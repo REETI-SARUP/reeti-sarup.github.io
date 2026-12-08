@@ -517,9 +517,9 @@ export const SPOTLIGHTS = [
       "Hiring & Leadership"
     ],
     "featured": false,
-    "title": "TY for participating! PD Tech Forward Newsletter",
-    "text": "TY for participating! PD Tech Forward Newsletter Thank you for participating in our quarterly Tech Forward Newsletter crossword puzzle. Your engagement and enthusiasm for our goal of fostering a Builder Culture within our tech ecosystem mean a lot to us. I hope you had fun solving the puzzle and bui",
-    "headline": "TY for participating! PD Tech Forward Newsletter",
+    "title": "PD Tech Forward Newsletter - encouraging Builder Culture",
+    "text": "PD Tech Forward Newsletter - encouraging Builder Culture Thank you for participating in our quarterly Tech Forward Newsletter crossword puzzle. Your engagement and enthusiasm for our goal of fostering a Builder Culture within our tech ecosystem mean a lot to us. I hope you had fun solving the puzzle and bui",
+    "headline": "PD Tech Forward Newsletter - encouraging Builder Culture",
     "excerpt": "Thank you for participating in our quarterly Tech Forward Newsletter crossword puzzle. Your engagement and enthusiasm for our goal of fostering a Builder Culture within our tech ecosystem mean a lot to us.",
     "message": "Thank you for participating in our quarterly Tech Forward Newsletter crossword puzzle. Your engagement and enthusiasm for our goal of fostering a Builder Culture within our tech ecosystem mean a lot to us. I hope you had fun solving the puzzle and building your knowledge of our Intuit Builder Culture. Don't forget to check out our Builder Culture FAQ as a resource to help you find the answers. Thanks again for being a part of our SBSEG PD community and for helping to create a Builder Culture!"
   },
@@ -1091,9 +1091,9 @@ export const SPOTLIGHTS = [
       "Recognition"
     ],
     "featured": false,
-    "title": "Q1–Q2 contributions",
+    "title": "Cypress Parallelization, CI/CD Integrations and Optimizations",
     "text": "Thank you for the contributions in Q1-Q2 Hi Reeti and Kushagra, Thank you for the due diligence and perseverance exhibited by both of you on the Cypress track. We are in such a great position with respect to Cypress parallelization as well as CI/CD integration thanks to the work done by you. Wishing",
-    "headline": "Thank you for the contributions in Q1-Q2 Hi Reeti and…",
+    "headline": "Cypress Parallelization, CI/CD Integrations and Optimizations",
     "excerpt": "Kushagra, Thank you for the due diligence and perseverance exhibited by both of you on the Cypress track. We are in such a great position with respect to Cypress parallelization as well as CI/CD integration thanks to the work done by you.",
     "message": "Hi Reeti and Kushagra, Thank you for the due diligence and perseverance exhibited by both of you on the Cypress track. We are in such a great position with respect to Cypress parallelization as well as CI/CD integration thanks to the work done by you. Wishing you both happy holidays and a happy, healthy and prosperous new year 2023!"
   },
@@ -1188,11 +1188,11 @@ export const SPOTLIGHTS = [
       "Product Launches"
     ],
     "featured": false,
-    "title": "Sage Data Import launch",
-    "text": "Hi Reeti, Congratulations on the successful launch of the Sage Data Import feature! This was a complicated feature with a huge number of dependencies, thus requiring a lot of collaboration and follow-up. It was heartening to see that the patience you showed and effort put in by you has turned out so",
-    "headline": "Sage Data Import launch",
-    "excerpt": "Hi Reeti, Congratulations on the successful launch of the Sage Data Import feature! This was a complicated feature with a huge number of dependencies, thus requiring a lot of collaboration and follow-up.",
-    "message": "Hi Reeti, Congratulations on the successful launch of the Sage Data Import feature! This was a complicated feature with a huge number of dependencies, thus requiring a lot of collaboration and follow-up. It was heartening to see that the patience you showed and effort put in by you has turned out so well. This initiative has been a great example of customer obsession and of working through numerous obstacles keeping the customer experience in mind. Kudos and keep it up!"
+    "title": "Data Import launch for Users Migrating to QBO",
+    "text": "Hi Reeti, Congratulations on the successful launch of the ████ Data Import feature! This was a complicated feature with a huge number of dependencies, thus requiring a lot of collaboration and follow-up. It was heartening to see that the patience you showed and effort put in by you has turned out so",
+    "headline": "Data Import launch for Users Migrating to QBO",
+    "excerpt": "Hi Reeti, Congratulations on the successful launch of the ████ Data Import feature! This was a complicated feature with a huge number of dependencies, thus requiring a lot of collaboration and follow-up.",
+    "message": "Hi Reeti, Congratulations on the successful launch of the ████ Data Import feature! This was a complicated feature with a huge number of dependencies, thus requiring a lot of collaboration and follow-up. It was heartening to see that the patience you showed and effort put in by you has turned out so well. This initiative has been a great example of customer obsession and of working through numerous obstacles keeping the customer experience in mind. Kudos and keep it up!"
   },
   {
     "id": 36,
@@ -1383,9 +1383,9 @@ export const SPOTLIGHTS = [
       "Speaking & Mentoring"
     ],
     "featured": false,
-    "title": "Intern Accessibility Hackathon",
+    "title": "Mentored Accessibility Hackathon at Intuit",
     "text": "Hi Reeti, Thank you for joining us for the Intern Accessibility Hackathon as a mentor. Your technical guidance helped the interns shape their ideas and implement their hacks - thank you for your passion and partnership in making our interns accessibility champions and providing a great hackathon exp",
-    "headline": "Intern Accessibility Hackathon",
+    "headline": "Mentored Accessibility Hackathon at Intuit",
     "excerpt": "Hi Reeti, Thank you for joining us for the Intern Accessibility Hackathon as a mentor. Your technical guidance helped the interns shape their ideas and implement their hacks - thank you for your passion and partnership in making our interns accessibility…",
     "message": "Hi Reeti, Thank you for joining us for the Intern Accessibility Hackathon as a mentor. Your technical guidance helped the interns shape their ideas and implement their hacks - thank you for your passion and partnership in making our interns accessibility champions and providing a great hackathon experience for the interns"
   },
@@ -1529,9 +1529,9 @@ export const SPOTLIGHTS = [
       "Recognition"
     ],
     "featured": true,
-    "title": "Consumer-grade work (from Nate Tippie, Founder of Chronobooks and Ex-Product Manager, Intuit)",
+    "title": "Consumer-grade work (Appreciation received from Nate Tippie, Founder of Chronobooks and Ex-Product Manager, Intuit)",
     "text": "Reeti's work is \"consumer grade\" all the way through. Her PRs delight customers, but even her internal communications and presentations are are so professional and polished that they could exported externally at any time. Her work is masterful and I have much to learn from it!",
-    "headline": "Consumer-grade work (from Nate Tippie, Founder of Chronobooks and Ex-Product Manager, Intuit)",
+    "headline": "Consumer-grade work (Appreciation received from Nate Tippie, Founder of Chronobooks and Ex-Product Manager, Intuit)",
     "excerpt": "Her PRs delight customers, but even her internal communications and presentations are are so professional and polished that they could exported externally at any time. Her work is masterful and I have much to learn from it!",
     "message": "customers, but even her internal communications and presentations are are so professional and polished that they could exported externally at any time. Her work is masterful and I have much to learn from it!"
   },
@@ -1545,9 +1545,9 @@ export const SPOTLIGHTS = [
       "Speaking & Mentoring"
     ],
     "featured": true,
-    "title": "Reeti as part of Batch and back up team has been an amazing…",
+    "title": "Reeti as part of Batch Transactions team has been amazing",
     "text": "Reeti as part of Batch and back up team has been an amazing team mate. She is always driven by customer obsession and really deliver awesome features. Recently she delivered Batch reclassification with little or no help. She did all end to end feature deliverables including identification of depende",
-    "headline": "Reeti as part of Batch and back up team has been an amazing…",
+    "headline": "Reeti as part of Batch Transactions team has been amazing",
     "excerpt": "team mate. She is always driven by customer obsession and really deliver awesome features. Recently she delivered Batch reclassification with little or no help.",
     "message": "is always driven by customer obsession and really deliver awesome features. Recently she delivered Batch reclassification with little or no help. She did all end to end feature deliverables including identification of dependencies, stakeholders, making sure that all the stakeholders are aligned and deliver things as per plan. This was a very flawless execution. I appreciate the efforts she made for this. Thanks, Abhish, Mandar."
   },
@@ -1577,9 +1577,9 @@ export const SPOTLIGHTS = [
       "Recognition"
     ],
     "featured": false,
-    "title": "Thank you for your incredible contributions to QBO…",
+    "title": "Incredible contributions in QBO Mid-Market Batch Team",
     "text": "Thank you for your incredible contributions to QBO Mid-Market Batch team in Q4! -Kelly",
-    "headline": "Thank you for your incredible contributions to QBO…",
+    "headline": "Incredible contributions in QBO Mid-Market Batch Team",
     "excerpt": "Mid-Market Batch team in Q4!…",
     "message": "Q4! -Kelly"
   },
@@ -1771,9 +1771,9 @@ export const SPOTLIGHTS = [
       "Recognition"
     ],
     "featured": false,
-    "title": "Product downgrade flows",
+    "title": "Tech tracks and resolving blockers in flows",
     "text": "Hi ██████, ███████ and Reeti, Thank you for driving the tech track of decomposing the soft blockers in the product downgrade flows so well. Thanks to your effort, we now have a clean separation of concerns and we've handled the these blockers in isolation. Adding additional blockers such as GSheets i",
-    "headline": "Product downgrade flows",
+    "headline": "Tech tracks and resolving blockers in flows",
     "excerpt": "Hi ██████, ███████ and Reeti, Thank you for driving the tech track of decomposing the soft blockers in the product downgrade flows so well. Thanks to your effort, we now have a clean separation of concerns and we've handled the these blockers in isolation.",
     "message": "Hi ██████, ███████ and Reeti, Thank you for driving the tech track of decomposing the soft blockers in the product downgrade flows so well. Thanks to your effort, we now have a clean separation of concerns and we've handled the these blockers in isolation. Adding additional blockers such as GSheets is so easy and modular in nature. Thank you for fixing one of the critical tech debts that we wanted to avoid in FY19Q4, within a quarter... Good job and looking forward to an \"encore\" Thanks Govinda"
   },
@@ -1787,9 +1787,9 @@ export const SPOTLIGHTS = [
       "Recognition"
     ],
     "featured": false,
-    "title": "Talent marketing brand",
+    "title": "Developing Best-in-class Global Talent - Early Careers Talent",
     "text": "Thank you Reeti for spending time with the talent marketing team and contributing to us developing the best possible global, tech talent focused brand campaign. We loved your passion for the Intuit brand and your feedback as well as the photos you shared will help us craft a message and creative tha",
-    "headline": "Talent marketing brand",
+    "headline": "Developing Best-in-class Global Talent - Early Careers Talent",
     "excerpt": "Thank you Reeti for spending time with the talent marketing team and contributing to us developing the best possible global, tech talent focused brand campaign.",
     "message": "Thank you Reeti for spending time with the talent marketing team and contributing to us developing the best possible global, tech talent focused brand campaign. We loved your passion for the Intuit brand and your feedback as well as the photos you shared will help us craft a message and creative that hopefully inspires talented engineers like yourself to come do the best work of their lives with Intuit. You truly exemplify living the Intuit life and our value of winning together. Jennifer Cottle James Thomas"
   },
@@ -1803,9 +1803,9 @@ export const SPOTLIGHTS = [
       "Recognition"
     ],
     "featured": false,
-    "title": "Interns Hackathon: Voice of Customer",
+    "title": "Interns Hackathon Winners: Voice of Customer - Delivered Awesome",
     "text": "Congratulations, Reeti as a member of team \"Elevating Voice of Customer\" !!! You were truly a winner for hacking in the category of \"Customer Success\". This is one of the top priorities for Intuit. Your hack is a great future state which will sort & prioritize customer feedback such that the most cr",
-    "headline": "Interns Hackathon: Voice of Customer",
+    "headline": "Interns Hackathon Winners: Voice of Customer - Delivered Awesome",
     "excerpt": "Congratulations, Reeti as a member of team \"Elevating Voice of Customer\" !!! You were truly a winner for hacking in the category of \"Customer Success\". This is one of the top priorities for Intuit.",
     "message": "Congratulations, Reeti as a member of team \"Elevating Voice of Customer\" !!! You were truly a winner for hacking in the category of \"Customer Success\". This is one of the top priorities for Intuit. Your hack is a great future state which will sort & prioritize customer feedback such that the most critical and genuine ones could be acted upon at the earliest by using sentimental analysis and ML to direct the feedback automatically to respective departments. Awesome job done by you & your team members !!! Continue to build upon this innovation streak and meet success !!! From - Early Career Team"
   }
